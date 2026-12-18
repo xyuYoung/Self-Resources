@@ -333,7 +333,7 @@ proxy-groups:
   # 策略组
 
   - name: Roman屋
-    icon: "https://cloudflareimg.cdn.sn/i/6b0789e71d668_1795656167.png"
+    icon: "https://v4.gh-proxy.org/https://raw.githubusercontent.com/xyuYoung/Self-Resources/refs/heads/main/Pictures/Roman屋.png"
     <<: *follow_Telegram
 
   - name: Twitter
