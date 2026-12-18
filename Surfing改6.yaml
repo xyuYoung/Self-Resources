@@ -267,13 +267,13 @@ proxy-groups:
       - 本地直连
 
   - name: DanFeng
-    icon: "https://raw.githubusercontent.com/xyuYoung/Self-Resources/refs/heads/main/Pictures/DanFeng.jpg"
+    icon: "https://v4.gh-proxy.org/https://raw.githubusercontent.com/xyuYoung/Self-Resources/refs/heads/main/Pictures/DanFeng.jpg"
     use:
       - proxy4
     type: select
   
   - name: 三毛
-    icon: "https://raw.githubusercontent.com/xyuYoung/Self-Resources/refs/heads/main/Pictures/三毛机场.png"
+    icon: "https://v4.gh-proxy.org/https://raw.githubusercontent.com/xyuYoung/Self-Resources/refs/heads/main/Pictures/三毛机场.png"
     type: url-test
     use:
       - proxy1
@@ -284,14 +284,14 @@ proxy-groups:
     <<: *app_groups
   
   - name: 天诚
-    icon: "https://raw.githubusercontent.com/xyuYoung/Self-Resources/refs/heads/main/Pictures/天诚.jpg"
+    icon: "https://v4.gh-proxy.org/https://raw.githubusercontent.com/xyuYoung/Self-Resources/refs/heads/main/Pictures/天诚.jpg"
     use:
       - proxy3
     <<: *s
     lazy: false
     
   - name: CM
-    icon: "https://raw.githubusercontent.com/xyuYoung/Self-Resources/refs/heads/main/Pictures/CM.jpg"
+    icon: "https://v4.gh-proxy.org/https://raw.githubusercontent.com/xyuYoung/Self-Resources/refs/heads/main/Pictures/CM.jpg"
     use:
       - proxy2
     <<: *s
@@ -310,7 +310,7 @@ proxy-groups:
     <<: *follow_Telegram
 
   - name: YT Music
-    icon: "https://uxwing.com/wp-content/themes/uxwing/download/brands-and-social-media/youtube-music-icon.svg"
+    icon: "https://v4.gh-proxy.org/https://raw.githubusercontent.com/xyuYoung/Self-Resources/refs/heads/main/Pictures/YouTube-Music.svg"
     <<: *app_groups
 
   - name: 漏网之鱼
