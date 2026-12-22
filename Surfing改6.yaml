@@ -497,12 +497,12 @@ rule-providers:
   china_ip:
     <<: *IPCIDR
     path: ./rules/china_ip.mrs
-    url: "https://raw.githubusercontent.com/xyuYoung/cn_ip/main/china.mrs"
+    url: "https://v4.gh-proxy.org/https://raw.githubusercontent.com/xyuYoung/cn_ip/main/china.mrs"
     
   china_ipv6:
     <<: *IPCIDR
     path: ./rules/china_ipv6.mrs
-    url: "https://raw.githubusercontent.com/xyuYoung/cn_ip/main/china6.mrs"
+    url: "https://v4.gh-proxy.org/https://raw.githubusercontent.com/xyuYoung/cn_ip/main/china6.mrs"
 
   WebRTC_端/域:
     <<: *Domain
