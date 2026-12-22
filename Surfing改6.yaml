@@ -378,7 +378,7 @@ proxy-groups:
 
   - name: Spotify
     icon: "https://v6.gh-proxy.org/https://github.com/musiyun124/mihomo/raw/refs/heads/main/icon2/Spotify.png"
-    <<: *CN_groups
+    <<: *follow_Telegram
 
   - name: TikTok
     icon: "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/TikTok_1.png"
