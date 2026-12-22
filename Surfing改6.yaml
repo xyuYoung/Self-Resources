@@ -204,6 +204,7 @@ CN_groups: &CN_groups
 #      - 延迟最低
       - 手动选择
       - DanFeng
+      - DanFeng-Pure
       - US
       - HK
       - SG
@@ -220,6 +221,7 @@ app_groups: &app_groups
 #      - 延迟最低
       - 手动选择
       - DanFeng
+      - DanFeng-Pure
       - US
       - HK
       - SG
@@ -239,6 +241,7 @@ follow_Telegram: &follow_Telegram
 #      - 延迟最低
       - 手动选择
       - DanFeng
+      - DanFeng-Pure
       - US
       - HK
       - SG
@@ -254,6 +257,7 @@ proxy-groups:
     type: select
     proxies:
       - DanFeng
+      - DanFeng-Pure
       - 天诚
       - CM
       - 三毛
@@ -267,6 +271,12 @@ proxy-groups:
       - 本地直连
 
   - name: DanFeng
+    icon: "https://v4.gh-proxy.org/https://raw.githubusercontent.com/xyuYoung/Self-Resources/refs/heads/main/Pictures/DanFeng.jpg"
+    use:
+      - proxy4
+    type: select
+
+  - name: DanFeng-Pure
     icon: "https://v4.gh-proxy.org/https://raw.githubusercontent.com/xyuYoung/Self-Resources/refs/heads/main/Pictures/DanFeng.jpg"
     use:
       - proxy4
