@@ -253,7 +253,7 @@ follow_Telegram: &follow_Telegram
 # 策略组
 proxy-groups:
   - name: 总模式
-    icon: "https://v6.gh-proxy.org/https://github.com/musiyun124/mihomo/raw/refs/heads/main/icon2/Main.png"
+    icon: "https://v4.gh-proxy.org/https://github.com/musiyun124/mihomo/raw/refs/heads/main/icon2/Main.png"
     type: select
     proxies:
       - DanFeng
@@ -312,7 +312,7 @@ proxy-groups:
     <<: *app_groups
 
   - name: GitHub
-    icon: "https://v6.gh-proxy.org/https://raw.githubusercontent.com/xiao4350/mihomo/refs/heads/main/icon3/GitHub.png"
+    icon: "https://v4.gh-proxy.org/https://raw.githubusercontent.com/xiao4350/mihomo/refs/heads/main/icon3/GitHub.png"
     <<: *follow_Telegram
 
   - name: AI
@@ -328,16 +328,16 @@ proxy-groups:
     <<: *app_groups
 
   - name: YouTube
-    icon: "https://v6.gh-proxy.org/https://github.com/musiyun124/mihomo/raw/refs/heads/main/icon2/YouTube.png"
+    icon: "https://v4.gh-proxy.org/https://github.com/musiyun124/mihomo/raw/refs/heads/main/icon2/YouTube.png"
     <<: *follow_Telegram
 
   - name: 手动选择
-    icon: "https://v6.gh-proxy.org/https://github.com/musiyun124/mihomo/raw/refs/heads/main/icon2/Select.png"
+    icon: "https://v4.gh-proxy.org/https://github.com/musiyun124/mihomo/raw/refs/heads/main/icon2/Select.png"
     type: select
     include-all-providers: true
 
   - name: 订阅更新
-    icon: "https://v6.gh-proxy.org/https://github.com/musiyun124/mihomo/raw/refs/heads/main/icon2/Update.png"
+    icon: "https://v4.gh-proxy.org/https://github.com/musiyun124/mihomo/raw/refs/heads/main/icon2/Update.png"
     <<: *CN_groups
 
   # 策略组
@@ -347,7 +347,7 @@ proxy-groups:
     <<: *follow_Telegram
 
   - name: Twitter
-    icon: "https://v6.gh-proxy.org/https://github.com/musiyun124/mihomo/raw/refs/heads/main/icon2/Twitter.png"
+    icon: "https://v4.gh-proxy.org/https://github.com/musiyun124/mihomo/raw/refs/heads/main/icon2/Twitter.png"
     <<: *follow_Telegram
     
   - name: PikPak
@@ -355,7 +355,7 @@ proxy-groups:
     <<: *follow_Telegram
 
   - name: 哔哩哔哩
-    icon: "https://v6.gh-proxy.org/https://github.com/musiyun124/mihomo/raw/refs/heads/main/icon2/BiliBili.png"
+    icon: "https://v4.gh-proxy.org/https://github.com/musiyun124/mihomo/raw/refs/heads/main/icon2/BiliBili.png"
     <<: *CN_groups
 
   - name: Steam
@@ -371,11 +371,11 @@ proxy-groups:
     <<: *CN_groups
 
   - name: E-hentai
-    icon: "https://v6.gh-proxy.org/https://github.com/musiyun124/mihomo/raw/refs/heads/main/icon2/E-hentai.png"
+    icon: "https://v4.gh-proxy.org/https://github.com/musiyun124/mihomo/raw/refs/heads/main/icon2/E-hentai.png"
     <<: *app_groups
 
   - name: Pixiv
-    icon: "https://v6.gh-proxy.org/https://github.com/musiyun124/mihomo/raw/refs/heads/main/icon2/Pixiv.png"
+    icon: "https://v4.gh-proxy.org/https://github.com/musiyun124/mihomo/raw/refs/heads/main/icon2/Pixiv.png"
     <<: *follow_Telegram
 
   - name: Emby
@@ -383,11 +383,11 @@ proxy-groups:
     <<: *follow_Telegram
 
   - name: Discord
-    icon: "https://v6.gh-proxy.org/https://github.com/musiyun124/mihomo/raw/refs/heads/main/icon2/Discord.png"
+    icon: "https://v4.gh-proxy.org/https://github.com/musiyun124/mihomo/raw/refs/heads/main/icon2/Discord.png"
     <<: *follow_Telegram
 
   - name: Spotify
-    icon: "https://v6.gh-proxy.org/https://github.com/musiyun124/mihomo/raw/refs/heads/main/icon2/Spotify.png"
+    icon: "https://v4.gh-proxy.org/https://github.com/musiyun124/mihomo/raw/refs/heads/main/icon2/Spotify.png"
     <<: *follow_Telegram
 
   - name: TikTok
@@ -395,19 +395,19 @@ proxy-groups:
     <<: *follow_Telegram
 
   - name: Instagram
-    icon: "https://v6.gh-proxy.org/https://github.com/musiyun124/mihomo/raw/refs/heads/main/icon2/Instagram.png"
+    icon: "https://v4.gh-proxy.org/https://github.com/musiyun124/mihomo/raw/refs/heads/main/icon2/Instagram.png"
     <<: *follow_Telegram
 
   - name: Netflix
-    icon: "https://v6.gh-proxy.org/https://github.com/musiyun124/mihomo/raw/refs/heads/main/icon2/Netflix.png"
+    icon: "https://v4.gh-proxy.org/https://github.com/musiyun124/mihomo/raw/refs/heads/main/icon2/Netflix.png"
     <<: *app_groups
 
   - name: GoogleFCM
-    icon: "https://v6.gh-proxy.org/https://raw.githubusercontent.com/xiao4350/mihomo/refs/heads/main/icon3/GoogleFCM.png"
+    icon: "https://v4.gh-proxy.org/https://raw.githubusercontent.com/xiao4350/mihomo/refs/heads/main/icon3/GoogleFCM.png"
     <<: *CN_groups
 
   - name: Facebook
-    icon: "https://v6.gh-proxy.org/https://github.com/musiyun124/mihomo/raw/refs/heads/main/icon2/Facebook.png"
+    icon: "https://v4.gh-proxy.org/https://github.com/musiyun124/mihomo/raw/refs/heads/main/icon2/Facebook.png"
     <<: *app_groups
 
   - name: Crypto
@@ -436,7 +436,7 @@ proxy-groups:
       - REJECT-DROP
 
   - name: WebRTC
-    icon: "https://v6.gh-proxy.org/https://raw.githubusercontent.com/xiao4350/mihomo/refs/heads/main/icon3/WebRTC.png"
+    icon: "https://v4.gh-proxy.org/https://raw.githubusercontent.com/xiao4350/mihomo/refs/heads/main/icon3/WebRTC.png"
     type: select
     proxies:
       - ⛔ 拒绝连接
@@ -446,7 +446,7 @@ proxy-groups:
   # -------- 自动策略组 --------
 
 #  - name: 延迟最低
-#    icon: "https://v6.gh-proxy.org/https://github.com/musiyun124/mihomo/raw/refs/heads/main/icon2/YCZD.png"
+#    icon: "https://v4.gh-proxy.org/https://github.com/musiyun124/mihomo/raw/refs/heads/main/icon2/YCZD.png"
 #    include-all-providers: true
 #    <<: *s
 
@@ -507,21 +507,21 @@ rule-providers:
   WebRTC_端/域:
     <<: *Domain
     path: ./rules/WebRTC.mrs
-    url: "https://v6.gh-proxy.org/https://github.com/musiyun124/mihomo/raw/refs/heads/main/rules/WebRTC.mrs"
+    url: "https://v4.gh-proxy.org/https://github.com/musiyun124/mihomo/raw/refs/heads/main/rules/WebRTC.mrs"
 
   Fake-IP-Filter:
     <<: *Domain
     path: ./rules/Fake-IP-Filter.mrs
-    url: "https://v6.gh-proxy.org/https://raw.githubusercontent.com/appshubcc/bett-rules/refs/heads/meta/geo/geosite/fakeip-filter.mrs"
+    url: "https://v4.gh-proxy.org/https://raw.githubusercontent.com/appshubcc/bett-rules/refs/heads/meta/geo/geosite/fakeip-filter.mrs"
 
   CN_IP:
     <<: *IPCIDR
     path: ./rules/CN_IP.mrs
-    url: "https://v6.gh-proxy.org/https://raw.githubusercontent.com/appshubcc/bett-rules/refs/heads/meta/geo/geoip/cn.mrs"
+    url: "https://v4.gh-proxy.org/https://raw.githubusercontent.com/appshubcc/bett-rules/refs/heads/meta/geo/geoip/cn.mrs"
   CN_域:
     <<: *Domain
     path: ./rules/CN_域.mrs
-    url: "https://v6.gh-proxy.org/https://raw.githubusercontent.com/appshubcc/bett-rules/refs/heads/meta/geo/geosite/cn.mrs"
+    url: "https://v4.gh-proxy.org/https://raw.githubusercontent.com/appshubcc/bett-rules/refs/heads/meta/geo/geosite/cn.mrs"
 
   No-ads-all_域:
     <<: *Domain
@@ -531,165 +531,165 @@ rule-providers:
   XiaoHongShu_域:
     <<: *Domain
     path: ./rules/XiaoHongShu.mrs
-    url: "https://v6.gh-proxy.org/https://raw.githubusercontent.com/appshubcc/bett-rules/refs/heads/meta/geo/geosite/xiaohongshu.mrs"
+    url: "https://v4.gh-proxy.org/https://raw.githubusercontent.com/appshubcc/bett-rules/refs/heads/meta/geo/geosite/xiaohongshu.mrs"
 
   DouYin_域:
     <<: *Domain
     path: ./rules/DouYin.mrs
-    url: "https://v6.gh-proxy.org/https://raw.githubusercontent.com/appshubcc/bett-rules/refs/heads/meta/geo/geosite/douyin.mrs"
+    url: "https://v4.gh-proxy.org/https://raw.githubusercontent.com/appshubcc/bett-rules/refs/heads/meta/geo/geosite/douyin.mrs"
 
   BiliBili_域:
     <<: *Domain
     path: ./rules/BiliBili.mrs
-    url: "https://v6.gh-proxy.org/https://raw.githubusercontent.com/appshubcc/bett-rules/refs/heads/meta/geo/geosite/bilibili.mrs"
+    url: "https://v4.gh-proxy.org/https://raw.githubusercontent.com/appshubcc/bett-rules/refs/heads/meta/geo/geosite/bilibili.mrs"
   BiliBili_IP:
     <<: *IPCIDR
     path: ./rules/BiliBili_IP.mrs
-    url: "https://v6.gh-proxy.org/https://raw.githubusercontent.com/appshubcc/bett-rules/refs/heads/meta/geo/geoip/bilibili.mrs"
+    url: "https://v4.gh-proxy.org/https://raw.githubusercontent.com/appshubcc/bett-rules/refs/heads/meta/geo/geoip/bilibili.mrs"
 
   Steam_域:
     <<: *Domain
     path: ./rules/Steam.mrs
-    url: "https://v6.gh-proxy.org/https://raw.githubusercontent.com/appshubcc/bett-rules/refs/heads/meta/geo/geosite/steam.mrs"
+    url: "https://v4.gh-proxy.org/https://raw.githubusercontent.com/appshubcc/bett-rules/refs/heads/meta/geo/geosite/steam.mrs"
 
   TikTok_域:
     <<: *Domain
     path: ./rules/TikTok.mrs
-    url: "https://v6.gh-proxy.org/https://raw.githubusercontent.com/appshubcc/bett-rules/refs/heads/meta/geo/geosite/tiktok.mrs"
+    url: "https://v4.gh-proxy.org/https://raw.githubusercontent.com/appshubcc/bett-rules/refs/heads/meta/geo/geosite/tiktok.mrs"
 
   Spotify_域:
     <<: *Domain
     path: ./rules/Spotify.mrs
-    url: "https://v6.gh-proxy.org/https://raw.githubusercontent.com/appshubcc/bett-rules/refs/heads/meta/geo/geosite/spotify.mrs"
+    url: "https://v4.gh-proxy.org/https://raw.githubusercontent.com/appshubcc/bett-rules/refs/heads/meta/geo/geosite/spotify.mrs"
   Spotify_IP:
     <<: *IPCIDR
     path: ./rules/Spotify_IP.mrs
-    url: "https://v6.gh-proxy.org/https://raw.githubusercontent.com/appshubcc/bett-rules/refs/heads/meta/geo/geoip/spotify.mrs"
+    url: "https://v4.gh-proxy.org/https://raw.githubusercontent.com/appshubcc/bett-rules/refs/heads/meta/geo/geoip/spotify.mrs"
 
   Facebook_域:
     <<: *Domain
     path: ./rules/Facebook.mrs
-    url: "https://v6.gh-proxy.org/https://raw.githubusercontent.com/appshubcc/bett-rules/refs/heads/meta/geo/geosite/facebook.mrs"
+    url: "https://v4.gh-proxy.org/https://raw.githubusercontent.com/appshubcc/bett-rules/refs/heads/meta/geo/geosite/facebook.mrs"
   Facebook_IP:
     <<: *IPCIDR
     path: ./rules/Facebook_IP.mrs
-    url: "https://v6.gh-proxy.org/https://raw.githubusercontent.com/appshubcc/bett-rules/refs/heads/meta/geo/geoip/facebook.mrs"
+    url: "https://v4.gh-proxy.org/https://raw.githubusercontent.com/appshubcc/bett-rules/refs/heads/meta/geo/geoip/facebook.mrs"
 
   E-hentai_域:
     <<: *Domain
     path: ./rules/E-hentai.mrs
-    url: "https://v6.gh-proxy.org/https://raw.githubusercontent.com/appshubcc/bett-rules/refs/heads/meta/geo/geosite/ehentai.mrs"
+    url: "https://v4.gh-proxy.org/https://raw.githubusercontent.com/appshubcc/bett-rules/refs/heads/meta/geo/geosite/ehentai.mrs"
 
   Pixiv_域:
     <<: *Domain
     path: ./rules/Pixiv.mrs
-    url: "https://v6.gh-proxy.org/https://raw.githubusercontent.com/appshubcc/bett-rules/refs/heads/meta/geo/geosite/pixiv.mrs"
+    url: "https://v4.gh-proxy.org/https://raw.githubusercontent.com/appshubcc/bett-rules/refs/heads/meta/geo/geosite/pixiv.mrs"
 
   Telegram_域:
     <<: *Domain
     path: ./rules/Telegram.mrs
-    url: "https://v6.gh-proxy.org/https://raw.githubusercontent.com/appshubcc/bett-rules/refs/heads/meta/geo/geosite/telegram.mrs"
+    url: "https://v4.gh-proxy.org/https://raw.githubusercontent.com/appshubcc/bett-rules/refs/heads/meta/geo/geosite/telegram.mrs"
   Telegram_IP:
     <<: *IPCIDR
     path: ./rules/Telegram_IP.mrs
-    url: "https://v6.gh-proxy.org/https://raw.githubusercontent.com/appshubcc/bett-rules/refs/heads/meta/geo/geoip/telegram.mrs"
+    url: "https://v4.gh-proxy.org/https://raw.githubusercontent.com/appshubcc/bett-rules/refs/heads/meta/geo/geoip/telegram.mrs"
 
   YouTube_域:
     <<: *Domain
     path: ./rules/YouTube.mrs
-    url: "https://v6.gh-proxy.org/https://raw.githubusercontent.com/appshubcc/bett-rules/refs/heads/meta/geo/geosite/youtube.mrs"
+    url: "https://v4.gh-proxy.org/https://raw.githubusercontent.com/appshubcc/bett-rules/refs/heads/meta/geo/geosite/youtube.mrs"
   YouTube_IP:
     <<: *IPCIDR
     path: ./rules/YouTube_IP.mrs
-    url: "https://v6.gh-proxy.org/https://github.com/peiyingyao/Rule-for-OCD/raw/refs/heads/master/rule/Clash/YouTube/YouTube_OCD_IP.mrs"
+    url: "https://v4.gh-proxy.org/https://github.com/peiyingyao/Rule-for-OCD/raw/refs/heads/master/rule/Clash/YouTube/YouTube_OCD_IP.mrs"
 
   Google_域:
     <<: *Domain
     path: ./rules/Google.mrs
-    url: "https://v6.gh-proxy.org/https://raw.githubusercontent.com/appshubcc/bett-rules/refs/heads/meta/geo/geosite/google.mrs"
+    url: "https://v4.gh-proxy.org/https://raw.githubusercontent.com/appshubcc/bett-rules/refs/heads/meta/geo/geosite/google.mrs"
   Google_IP:
     <<: *IPCIDR
     path: ./rules/Google_IP.mrs
-    url: "https://v6.gh-proxy.org/https://raw.githubusercontent.com/appshubcc/bett-rules/refs/heads/meta/geo/geoip/google.mrs"
+    url: "https://v4.gh-proxy.org/https://raw.githubusercontent.com/appshubcc/bett-rules/refs/heads/meta/geo/geoip/google.mrs"
 
   Microsoft_域:
     <<: *Domain
     path: ./rules/Microsoft.mrs
-    url: "https://v6.gh-proxy.org/https://raw.githubusercontent.com/appshubcc/bett-rules/refs/heads/meta/geo/geosite/microsoft.mrs"
+    url: "https://v4.gh-proxy.org/https://raw.githubusercontent.com/appshubcc/bett-rules/refs/heads/meta/geo/geosite/microsoft.mrs"
 
   Apple_域:
     <<: *Domain
     path: ./rules/Apple.mrs
-    url: "https://v6.gh-proxy.org/https://raw.githubusercontent.com/appshubcc/bett-rules/refs/heads/meta/geo/geosite/apple.mrs"
+    url: "https://v4.gh-proxy.org/https://raw.githubusercontent.com/appshubcc/bett-rules/refs/heads/meta/geo/geosite/apple.mrs"
   Apple_IP:
     <<: *IPCIDR
     path: ./rules/Apple_IP.mrs
-    url: "https://v6.gh-proxy.org/https://raw.githubusercontent.com/appshubcc/bett-rules/refs/heads/meta/geo/geoip/apple.mrs"
+    url: "https://v4.gh-proxy.org/https://raw.githubusercontent.com/appshubcc/bett-rules/refs/heads/meta/geo/geoip/apple.mrs"
 
   AI_域:
     <<: *Domain
     path: ./rules/AI.mrs
-    url: "https://v6.gh-proxy.org/https://github.com/DustinWin/ruleset_geodata/raw/refs/heads/mihomo-ruleset/ai.mrs"
+    url: "https://v4.gh-proxy.org/https://github.com/DustinWin/ruleset_geodata/raw/refs/heads/mihomo-ruleset/ai.mrs"
   AI_IP:
     <<: *IPCIDR
     path: ./rules/AI_IP.mrs
-    url: "https://v6.gh-proxy.org/https://raw.githubusercontent.com/appshubcc/bett-rules/refs/heads/meta/geo/geoip/ai.mrs"
+    url: "https://v4.gh-proxy.org/https://raw.githubusercontent.com/appshubcc/bett-rules/refs/heads/meta/geo/geoip/ai.mrs"
 
   Instagram_域:
     <<: *Domain
     path: ./rules/Instagram.mrs
-    url: "https://v6.gh-proxy.org/https://raw.githubusercontent.com/appshubcc/bett-rules/refs/heads/meta/geo/geosite/instagram.mrs"
+    url: "https://v4.gh-proxy.org/https://raw.githubusercontent.com/appshubcc/bett-rules/refs/heads/meta/geo/geosite/instagram.mrs"
 
   Netflix_域:
     <<: *Domain
     path: ./rules/Netflix.mrs
-    url: "https://v6.gh-proxy.org/https://raw.githubusercontent.com/appshubcc/bett-rules/refs/heads/meta/geo/geosite/netflix.mrs"
+    url: "https://v4.gh-proxy.org/https://raw.githubusercontent.com/appshubcc/bett-rules/refs/heads/meta/geo/geosite/netflix.mrs"
   Netflix_IP:
     <<: *IPCIDR
     path: ./rules/Netflix_IP.mrs
-    url: "https://v6.gh-proxy.org/https://raw.githubusercontent.com/appshubcc/bett-rules/refs/heads/meta/geo/geoip/netflix.mrs"
+    url: "https://v4.gh-proxy.org/https://raw.githubusercontent.com/appshubcc/bett-rules/refs/heads/meta/geo/geoip/netflix.mrs"
 
   Emby_域:
     <<: *Domain
     path: ./rules/Emby.mrs
-    url: "https://v6.gh-proxy.org/https://github.com/musiyun124/mihomo/raw/refs/heads/main/rules/Emby.mrs"
+    url: "https://v4.gh-proxy.org/https://github.com/musiyun124/mihomo/raw/refs/heads/main/rules/Emby.mrs"
 
   Discord_域:
     <<: *Domain
     path: ./rules/Discord.mrs
-    url: "https://v6.gh-proxy.org/https://raw.githubusercontent.com/appshubcc/bett-rules/refs/heads/meta/geo/geosite/discord.mrs"
+    url: "https://v4.gh-proxy.org/https://raw.githubusercontent.com/appshubcc/bett-rules/refs/heads/meta/geo/geosite/discord.mrs"
 
   GitHub_域:
     <<: *Domain
     path: ./rules/GitHub.mrs
-    url: "https://v6.gh-proxy.org/https://raw.githubusercontent.com/appshubcc/bett-rules/refs/heads/meta/geo/geosite/github.mrs"
+    url: "https://v4.gh-proxy.org/https://raw.githubusercontent.com/appshubcc/bett-rules/refs/heads/meta/geo/geosite/github.mrs"
 
   Twitter_域:
     <<: *Domain
     path: ./rules/Twitter.mrs
-    url: "https://v6.gh-proxy.org/https://raw.githubusercontent.com/appshubcc/bett-rules/refs/heads/meta/geo/geosite/twitter.mrs"
+    url: "https://v4.gh-proxy.org/https://raw.githubusercontent.com/appshubcc/bett-rules/refs/heads/meta/geo/geosite/twitter.mrs"
   Twitter_IP:
     <<: *IPCIDR
     path: ./rules/Twitter_IP.mrs
-    url: "https://v6.gh-proxy.org/https://raw.githubusercontent.com/appshubcc/bett-rules/refs/heads/meta/geo/geoip/twitter.mrs"
+    url: "https://v4.gh-proxy.org/https://raw.githubusercontent.com/appshubcc/bett-rules/refs/heads/meta/geo/geoip/twitter.mrs"
 
   Private_域:
     <<: *Domain
     path: ./rules/LAN.mrs
-    url: "https://v6.gh-proxy.org/https://raw.githubusercontent.com/appshubcc/bett-rules/refs/heads/meta/geo/geosite/private.mrs"
+    url: "https://v4.gh-proxy.org/https://raw.githubusercontent.com/appshubcc/bett-rules/refs/heads/meta/geo/geosite/private.mrs"
   Private_IP:
     <<: *IPCIDR
     path: ./rules/Private_IP.mrs
-    url: "https://v6.gh-proxy.org/https://raw.githubusercontent.com/appshubcc/bett-rules/refs/heads/meta/geo/geoip/private.mrs"
+    url: "https://v4.gh-proxy.org/https://raw.githubusercontent.com/appshubcc/bett-rules/refs/heads/meta/geo/geoip/private.mrs"
 
   PublicTracker:
     <<: *Domain
     path: ./rules/category-public-tracker.mrs
-    url: "https://v6.gh-proxy.org/https://raw.githubusercontent.com/appshubcc/bett-rules/refs/heads/meta/geo/geosite/category-public-tracker.mrs"
+    url: "https://v4.gh-proxy.org/https://raw.githubusercontent.com/appshubcc/bett-rules/refs/heads/meta/geo/geosite/category-public-tracker.mrs"
   HTTPDNS-CN:
     <<: *Domain
     path: ./rules/category-httpdns-cn.mrs
-    url: "https://v6.gh-proxy.org/https://raw.githubusercontent.com/appshubcc/bett-rules/refs/heads/meta/geo/geosite/category-httpdns-cn.mrs"
+    url: "https://v4.gh-proxy.org/https://raw.githubusercontent.com/appshubcc/bett-rules/refs/heads/meta/geo/geosite/category-httpdns-cn.mrs"
   Trackers:
     <<: *Domain
     path: ./rules/trackers_domain.mrs
@@ -697,81 +697,82 @@ rule-providers:
   Category-DoH:
     <<: *Domain
     path: ./rules/category-doh.mrs
-    url: "https://v6.gh-proxy.org/https://raw.githubusercontent.com/appshubcc/bett-rules/refs/heads/meta/geo/geosite/category-doh.mrs"
+    url: "https://v4.gh-proxy.org/https://raw.githubusercontent.com/appshubcc/bett-rules/refs/heads/meta/geo/geosite/category-doh.mrs"
   Xunlei:
     <<: *Domain
     path: ./rules/xunlei.mrs
-    url: "https://v6.gh-proxy.org/https://raw.githubusercontent.com/appshubcc/bett-rules/refs/heads/meta/geo/geosite/xunlei.mrs"
+    url: "https://v4.gh-proxy.org/https://raw.githubusercontent.com/appshubcc/bett-rules/refs/heads/meta/geo/geosite/xunlei.mrs"
   Crypto:
     <<: *Domain
     path: ./rules/category-cryptocurrency.mrs
-    url: "https://v6.gh-proxy.org/https://raw.githubusercontent.com/appshubcc/bett-rules/refs/heads/meta/geo/geosite/category-cryptocurrency.mrs"
+    url: "https://v4.gh-proxy.org/https://raw.githubusercontent.com/appshubcc/bett-rules/refs/heads/meta/geo/geosite/category-cryptocurrency.mrs"
   PayPal:
     <<: *Domain
     path: ./rules/paypal.mrs
-    url: "https://v6.gh-proxy.org/https://raw.githubusercontent.com/appshubcc/bett-rules/refs/heads/meta/geo/geosite/paypal.mrs"
+    url: "https://v4.gh-proxy.org/https://raw.githubusercontent.com/appshubcc/bett-rules/refs/heads/meta/geo/geosite/paypal.mrs"
   Bing:
     <<: *Domain
     path: ./rules/bing.mrs
-    url: "https://v6.gh-proxy.org/https://raw.githubusercontent.com/appshubcc/bett-rules/refs/heads/meta/geo/geosite/bing.mrs"
+    url: "https://v4.gh-proxy.org/https://raw.githubusercontent.com/appshubcc/bett-rules/refs/heads/meta/geo/geosite/bing.mrs"
   MSN:
     <<: *Domain
     path: ./rules/msn.mrs
-    url: "https://v6.gh-proxy.org/https://raw.githubusercontent.com/appshubcc/bett-rules/refs/heads/meta/geo/geosite/msn.mrs"
+    url: "https://v4.gh-proxy.org/https://raw.githubusercontent.com/appshubcc/bett-rules/refs/heads/meta/geo/geosite/msn.mrs"
   GameDownload:
     <<: *Domain
     path: ./rules/category-game-platforms-download.mrs
-    url: "https://v6.gh-proxy.org/https://raw.githubusercontent.com/appshubcc/bett-rules/refs/heads/meta/geo/geosite/category-game-platforms-download.mrs"
+    url: "https://v4.gh-proxy.org/https://raw.githubusercontent.com/appshubcc/bett-rules/refs/heads/meta/geo/geosite/category-game-platforms-download.mrs"
   GamesGlobal:
     <<: *Domain
     path: ./rules/category-games-!cn.mrs
-    url: "https://v6.gh-proxy.org/https://raw.githubusercontent.com/appshubcc/bett-rules/refs/heads/meta/geo/geosite/category-games-!cn.mrs"
+    url: "https://v4.gh-proxy.org/https://raw.githubusercontent.com/appshubcc/bett-rules/refs/heads/meta/geo/geosite/category-games-!cn.mrs"
   GamesCN:
     <<: *Domain
     path: ./rules/category-games-cn.mrs
-    url: "https://v6.gh-proxy.org/https://raw.githubusercontent.com/appshubcc/bett-rules/refs/heads/meta/geo/geosite/category-games-cn.mrs"
+    url: "https://v4.gh-proxy.org/https://raw.githubusercontent.com/appshubcc/bett-rules/refs/heads/meta/geo/geosite/category-games-cn.mrs"
   PlayStation:
     <<: *Domain
     path: ./rules/playstation.mrs
-    url: "https://v6.gh-proxy.org/https://raw.githubusercontent.com/appshubcc/bett-rules/refs/heads/meta/geo/geosite/playstation.mrs"
+    url: "https://v4.gh-proxy.org/https://raw.githubusercontent.com/appshubcc/bett-rules/refs/heads/meta/geo/geosite/playstation.mrs"
   Epic:
     <<: *Domain
     path: ./rules/epicgames.mrs
-    url: "https://v6.gh-proxy.org/https://raw.githubusercontent.com/appshubcc/bett-rules/refs/heads/meta/geo/geosite/epicgames.mrs"
+    url: "https://v4.gh-proxy.org/https://raw.githubusercontent.com/appshubcc/bett-rules/refs/heads/meta/geo/geosite/epicgames.mrs"
   Origin:
     <<: *Domain
     path: ./rules/origin.mrs
-    url: "https://v6.gh-proxy.org/https://raw.githubusercontent.com/appshubcc/bett-rules/refs/heads/meta/geo/geosite/origin.mrs"
+    url: "https://v4.gh-proxy.org/https://raw.githubusercontent.com/appshubcc/bett-rules/refs/heads/meta/geo/geosite/origin.mrs"
   Blizzard:
     <<: *Domain
     path: ./rules/blizzard.mrs
-    url: "https://v6.gh-proxy.org/https://raw.githubusercontent.com/appshubcc/bett-rules/refs/heads/meta/geo/geosite/blizzard.mrs"
+    url: "https://v4.gh-proxy.org/https://raw.githubusercontent.com/appshubcc/bett-rules/refs/heads/meta/geo/geosite/blizzard.mrs"
   Nintendo:
     <<: *Domain
     path: ./rules/nintendo.mrs
-    url: "https://v6.gh-proxy.org/https://raw.githubusercontent.com/appshubcc/bett-rules/refs/heads/meta/geo/geosite/nintendo.mrs"
+    url: "https://v4.gh-proxy.org/https://raw.githubusercontent.com/appshubcc/bett-rules/refs/heads/meta/geo/geosite/nintendo.mrs"
   Ubisoft:
     <<: *Domain
     path: ./rules/ubisoft.mrs
-    url: "https://v6.gh-proxy.org/https://raw.githubusercontent.com/appshubcc/bett-rules/refs/heads/meta/geo/geosite/ubisoft.mrs"
+    url: "https://v4.gh-proxy.org/https://raw.githubusercontent.com/appshubcc/bett-rules/refs/heads/meta/geo/geosite/ubisoft.mrs"
   GOG:
     <<: *Domain
     path: ./rules/gog.mrs
-    url: "https://v6.gh-proxy.org/https://raw.githubusercontent.com/appshubcc/bett-rules/refs/heads/meta/geo/geosite/gog.mrs"
+    url: "https://v4.gh-proxy.org/https://raw.githubusercontent.com/appshubcc/bett-rules/refs/heads/meta/geo/geosite/gog.mrs"
   Xbox:
     <<: *Domain
     path: ./rules/xbox.mrs
-    url: "https://v6.gh-proxy.org/https://raw.githubusercontent.com/appshubcc/bett-rules/refs/heads/meta/geo/geosite/xbox.mrs"
+    url: "https://v4.gh-proxy.org/https://raw.githubusercontent.com/appshubcc/bett-rules/refs/heads/meta/geo/geosite/xbox.mrs"
   EA:
     <<: *Domain
     path: ./rules/ea.mrs
-    url: "https://v6.gh-proxy.org/https://raw.githubusercontent.com/appshubcc/bett-rules/refs/heads/meta/geo/geosite/ea.mrs"
+    url: "https://v4.gh-proxy.org/https://raw.githubusercontent.com/appshubcc/bett-rules/refs/heads/meta/geo/geosite/ea.mrs"
 
 # ============ 路由规则 ============
 # 规则优先级：从上到下依次匹配，命中即停止
 rules:
   # -------- 自定义规则优先 --------
   - PROCESS-NAME,sub_store_node,订阅更新
+  - DOMAIN-KEYWORD,v4.gh-proxy,本地直连
   - DOMAIN-KEYWORD,v6.gh-proxy,本地直连
   - DOMAIN,time.is,本地直连
   - DOMAIN-SUFFIX,pool.ntp.org,本地直连
