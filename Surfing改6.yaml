@@ -456,7 +456,7 @@ proxy-groups:
     icon: "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Singapore.png"
     filter: "^(?=.*(新加坡|坡|狮城|SG|Singapore)).*$"
     include-all-providers: true
-    <<: *lbr
+    type: select
 
   - name: US
     icon: "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/United_States.png"
@@ -850,7 +850,7 @@ rules:
   - PROCESS-NAME,com.google.android.apps.youtube.music,YT Music
   - PROCESS-NAME,com.metrolist.music,YT Music #第三方yt music
   
-  - PROCESS-NAME,com.yenaly.han1meviewer,HK
+  - PROCESS-NAME,com.yenaly.han1meviewer,SG
   - PROCESS-NAME,com.butter.flai,Telegram #FLAI
   - PROCESS-NAME,com.flai.flai,Telegram #FLAI
   - PROCESS-NAME,com.looker.droidify,Telegram #droidify
